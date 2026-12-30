@@ -1,2 +1,11 @@
-# myorario-releases
-MyOrario Android APK releases
+# MyOrario
+
+Επίσημος χώρος διανομής APK της εφαρμογής MyOrario για Android.
+
+## Εγκατάσταση
+
+1. Άνοιξε τη σελίδα [Releases](https://github.com/Velliouras/myorario-releases/releases).
+2. Κατέβασε το APK της τελευταίας έκδοσης όταν δημοσιευτεί.
+3. Άνοιξέ το στο Android και, αν ζητηθεί, επίτρεψε την εγκατάσταση από τη συγκεκριμένη εφαρμογή λήψης.
+
+Ο πηγαίος κώδικας διατηρείται σε ξεχωριστό ιδιωτικό repository.
